@@ -1,0 +1,26 @@
+# Implement Linux memory management commands (free, vmstat) and Memory 
+Allocation System Calls (malloc, sbrk) 
+
+Objective 
+
+To provide students with an in-depth understanding of Linux virtual memory management architecture, 
+system-wide memory telemetry commands (free, vmstat), user-space memory management (malloc), and 
+low-level kernel system calls (brk, sbrk, mmap). 
+
+Theory: 
+
+Linux Virtual Memory & Heap Allocation 
+Dynamic Paging & Demand Paging: 
+Virtual memory is divided into 4 KB pages mapped to physical RAM 
+frames via page tables by the MMU. Calling malloc() reserves virtual address space (VIRT); physical RAM 
+(RSS) is allocated lazily via minor page faults only when memory is read or written. 
+
+free & vmstat: 
+free -h displays total, used, free, shared, buff/cache, and available RAM/swap. vmstat 1 3 
+reports runnable processes (r), blocked processes (b), swap I/O (si, so), block I/O (bi, bo), interrupts (in), 
+context switches (cs), and CPU percentages. 
+
+sbrk() vs. mmap(): 
+For small allocations (< 128 KB), glibc malloc() expands the process heap by moving the 
+program break via brk() / sbrk(). For large allocations (≥ 128 KB), malloc() creates an anonymous private 
+mapping via mmap() so memory can be immediately returned to the OS upon free().

@@ -1,0 +1,21 @@
+# Time Stamping and Automating Execution using Makefile 
+
+Objective 
+
+To understand file timestamp inspection and manipulation (stat, touch) in Linux and automate multifile C 
+project compilation using the GNU make utility and a Makefile. 
+
+Theory:
+
+ Time Stamping & Makefile Automation 
+
+Every file in Linux maintains three primary timestamps inspected via stat: Access time (atime), Modify time 
+(mtime), and Change time (ctime). The touch command updates timestamps (e.g., touch -a -t or touch -mt). 
+The make build automation tool uses modification timestamps to recompile only those source files whose 
+dependencies have changed since the last build, saving compilation time in multimodule projects.
+ 
+Procedure:
+
+ Multi-File C Project with Makefile 
+Create five modular files: header file calc.h, implementation files add.c, sub.c, mul.c, driver file main.c, and 
+build script Makefile.

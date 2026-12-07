@@ -1,0 +1,20 @@
+# Write programs to create and manage processes using system calls (fork(), exec(), 
+wait()) and study parent-child lifecycle 
+
+Objective 
+
+To provide students with hands-on experience in POSIX process management within a Linux environment 
+using core system calls—fork(), exec(), and wait()—covering process creation, memory space duplication, 
+executable image replacement, and parent-child synchronization. 
+
+Theory: 
+
+POSIX Process System Calls 
+fork(): Creates a new child process by duplicating the calling parent process's address space. Returns 0 to 
+the child process, the child's positive PID to the parent process, and -1 on failure.
+ 
+exec() (e.g., execlp()): Replaces the current process's memory image (code, data, heap, stack) with a new 
+executable binary while retaining the same PID. 
+
+wait(&status): Suspends execution of the parent process until one of its children terminates, preventing 
+zombie processes and allowing inspection of exit codes via WIFEXITED(status) and WEXITSTATUS(status). 

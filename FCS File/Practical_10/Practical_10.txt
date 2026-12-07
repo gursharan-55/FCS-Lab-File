@@ -1,0 +1,26 @@
+# Basic Concepts of Cloud Computing: Service Models (IaaS, PaaS, SaaS) and 
+Deployment Models 
+
+Aim 
+
+To understand the basic concepts of cloud computing service models—IaaS, PaaS, and SaaS— along with 
+cloud deployment models, and perform a practical cloud-based activity.
+
+Deployment Models: 
+
+Public Cloud (shared multi-tenant infrastructure operated by third-party providers like 
+GCP/AWS), Private Cloud (dedicated single-organization infrastructure), Hybrid Cloud (integrating on-premises 
+private infrastructure with public cloud resources), and Community Cloud (shared among organizations with 
+common compliance needs).
+ 
+Quick Implementation Procedure 
+
+Part A – IaaS (Google Compute Engine): Open Google Cloud Console → Compute Engine → VM Instances → 
+Create Instance. Configure VM Name cloud-lab with Ubuntu Linux, click Create, open browser SSH 
+terminal, and run pwd, mkdir cloudlab, cd cloudlab, and echo "Hello Cloud" > test.txt. 
+
+Part B – PaaS (Google App Engine): Deploy an application module onto Google App Engine where 
+underlying OS patches and server scaling are managed automatically. 
+
+Part C – SaaS (Google Docs): Open Google Docs in a browser, create and save a cloud document without 
+installing local office software. 

@@ -1,0 +1,16 @@
+# Basic Commands of Linux OS: Navigation (ls, cd), File Manipulation (cp, mv, rm), 
+Viewing (cat, less), whereis, whatis and their options.
+
+Objective 
+
+To build fundamental command-line interface (CLI) fluency in a Linux environment, enabling students to 
+navigate the filesystem hierarchy, perform file management operations safely, inspect textual data, and 
+retrieve command locations and manual documentation. 
+
+Learning Outcomes 
+
+Navigate the Linux directory tree using absolute and relative paths with cd and ls. 
+Execute file management tasks (copying, moving, renaming, and removing) using cp, mv, and rm. 
+Inspect text files efficiently using whole-file output (cat) and paginated viewing (less). 
+Locate system binaries, source code, and documentation using whereis and whatis. 
+Utilize standard command options (-l, -a, -r, -i, -f) to control execution and prevent accidental data loss. 

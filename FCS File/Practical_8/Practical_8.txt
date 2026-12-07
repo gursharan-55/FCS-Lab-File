@@ -1,0 +1,21 @@
+# Basic Linux Command-Line Operations for File Management, Directory Navigation, 
+File Viewing, and Obtaining Command Help 
+
+Objective 
+
+To establish foundational skills in the Linux Command-Line Interface (CLI) for navigating the filesystem 
+hierarchy, performing structured file and directory management, inspecting text files using head/tail/cat/less 
+utilities, and utilizing built-in manual and help systems. 
+
+Hands-On Lab Procedure 
+
+1. Environment Navigation: Verify current path using pwd, list contents with ls -l and ls -la, and traverse 
+paths with cd /tmp and cd ~. 
+2. Directory & File Creation: Construct nested directories mkdir -p ~/cli_lab/notes ~/cli_lab/data and create 
+empty files using touch. 
+3. File Copying, Moving, and Renaming: Populate files via redirection (>), back up files with cp, relocate files 
+across folders with mv, and rename files using mv. 
+4. Viewing File Contents: Inspect entire files with cat -n, paginate large files with less /etc/services, and 
+inspect top/bottom lines via head -n 5 /etc/passwd and tail -n 5 /etc/passwd. 
+5. Command Assistance & Cleanup: Query command documentation using whatis, --help, man, and man -k, 
+followed by safe interactive cleanup using rm -i and rmdir.

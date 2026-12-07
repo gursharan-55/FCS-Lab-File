@@ -1,0 +1,19 @@
+# Execute Basic and User Status Commands: su, sudo, man, help, history, who, 
+whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot, clear and their 
+options 
+
+Objective 
+
+To introduce students to Linux system administration, user session management, privilege escalation, system 
+health monitoring, and terminal control commands, developing fundamental skills for auditing user activity 
+and inspecting system resources. 
+
+Learning Outcomes 
+
+Verify active user contexts, effective user IDs, group memberships, and terminal sessions using whoami, id, 
+who, and tty. 
+Elevate and switch user privileges securely using su and sudo. 
+Monitor system status, kernel specifications, resource utilization, uptime, and clock details using uname, 
+uptime, free, hostname, date, and cal. 
+Retrieve built-in documentation and command history using man, help, and history, and manage 
+terminal/power state via clear and reboot.

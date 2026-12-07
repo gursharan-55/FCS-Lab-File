@@ -1,0 +1,13 @@
+# Basic concepts of Version Control using Git (init, config, status, add, commit, log) 
+
+Objective 
+
+To introduce students to the principles of Distributed Version Control Systems (DVCS) using Git, providing 
+hands-on experience in initializing repositories, managing file lifecycles across the working directory, staging 
+area, and local repository, and inspecting commit history.
+ 
+Theory:
+ Git Three-Tree Architecture 
+Git tracks project snapshots across three logical areas: the Working Directory (untracked and modified files on 
+disk), the Staging Area / Index (changes prepared for the next snapshot via git add), and the Local Repository 
+(.git) (permanent immutable commit objects created via git commit). 

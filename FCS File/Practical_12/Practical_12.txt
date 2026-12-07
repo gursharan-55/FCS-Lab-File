@@ -1,0 +1,23 @@
+# Understanding Virtualization by Creating and Using a Virtual Machine in a 
+Virtualization Environment 
+
+Aim 
+
+To understand the concept of hardware virtualization by creating and using a guest virtual machine inside a 
+Type-2 hypervisor environment (Oracle VM VirtualBox).
+ 
+Theory & Requirements 
+
+Virtualization is a technology that abstracts physical hardware resources (CPU, RAM, storage, network 
+interfaces) through a hypervisor layer, enabling a single host computer to run multiple isolated guest Virtual 
+Machines simultaneously. Requirements: Host Computer (minimum 4 GB RAM), Oracle VM VirtualBox, and 
+Ubuntu Linux 64-bit ISO image. 
+
+Procedure 
+
+1. Create VM in VirtualBox: Open Oracle VirtualBox, click New, set Name to Ubuntu-Lab, Type to Linux, and 
+Version to Ubuntu (64-bit). 
+2. Allocate Hardware Resources: Assign 2048 MB (2 GB) of RAM and create a dynamically allocated VDI 
+(VirtualBox Disk Image) virtual hard disk of 20 GB. 
+3. Install & Operate Guest OS: Attach the Ubuntu ISO, boot the VM, complete OS installation with user 
+gursharan, open the Ubuntu Terminal, and verify virtualization and file operations.

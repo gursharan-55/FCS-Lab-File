@@ -1,0 +1,21 @@
+# Creating and Managing a GitHub Repository and Synchronizing Local and Remote 
+Repositories using Git 
+
+Objective 
+
+To equip students with core competencies in remote version control management using Git and GitHub, 
+establishing practical fluency in linking local repositories to remote cloud hosts, publishing code snapshots, 
+cloning repositories, and synchronizing distributed changes. 
+
+Procedure:
+ Local-to-Remote Synchronization Workflow 
+1. Create Remote Repository on GitHub: Log in to GitHub, select New repository, name it githubsync-demo, 
+leave initialization checkboxes unchecked so the repository starts empty, and copy the HTTPS remote URL. 
+2. Initialize & Link Local Repository: Create local workspace ~/github-sync-demo, run git init, stage and 
+commit initial files (README.md, index.js), rename branch via git branch -M main, and bind remote alias 
+using git remote add origin <URL>. 
+3. Publish Local Commits: Upload commits and set upstream branch tracking using git push -u origin main 
+(authenticating with GitHub username and Personal Access Token). 
+4. Clone & Synchronize Changes: Replicate the repository into ~/cloned_project using git clone, push new 
+commits from the secondary workspace, and retrieve updates into the primary workspace via git pull 
+origin main.

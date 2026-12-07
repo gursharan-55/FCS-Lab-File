@@ -1,0 +1,22 @@
+#Introduction to GCC Compiler: Basics of GCC, Compilation and Execution of Program 
+
+Objective 
+
+To provide students with a foundational understanding of the GNU Compiler Collection (GCC) toolchain, 
+demystifying how human-readable C/C++ source code translates into architecture-specific machine binaries, 
+and establishing core command-line proficiency required for system-level programming and debugging. 
+
+Learning Outcomes 
+
+Explain the role and modular structure (Frontend, Middle-end, Backend) of the GCC compiler system. 
+Identify and differentiate the four sequential stages of compilation: Preprocessing (.i), Compilation (.s), 
+Assembly (.o), and Linking (executable binary). 
+
+Execute terminal commands using key GCC flags (-E, -S, -c, -o, -Wall) to control build outputs. 
+Run generated binaries in a Linux/Unix environment and verify execution outputs. 
+
+Theory & Installation of GCC on Linux 
+
+The GCC (GNU Compiler Collection) is a suite of programming language compilers developed by the GNU 
+Project. It is a free and open-source set of compilers supporting C, C++, Fortran, Ada, and other languages, 
+providing a high-performance and portable compiler infrastructure.

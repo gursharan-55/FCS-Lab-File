@@ -1,0 +1,31 @@
+# Execute Directory-oriented Commands: cd, pwd, mkdir, rmdir and their options 
+
+Objective 
+
+To equip students with core competencies in navigating and managing the Linux filesystem hierarchy using 
+directory-specific utilities, enabling efficient structure creation, absolute and relative traversal, symbolic link 
+path handling, and safe directory cleanup. 
+
+Learning Outcomes 
+
+Identify the current working directory path using pwd in both logical (-L) and physical (-P) modes. 
+Navigate the filesystem tree efficiently using standard shortcuts and path arguments with cd. 
+Construct nested directory structures and set default directory permissions using mkdir. 
+Remove empty single and nested directory trees safely using rmdir. 
+
+Procedure & Command Reference 
+
+pwd [OPTION] (Print Working Directory): Prints the full absolute path of the current working directory. -L 
+prints the logical $PWD path including symbolic links; -P resolves all symbolic links to display the physical 
+storage path. 
+
+cd [OPTION] [DIRECTORY] (Change Directory): Switches shell working directory. Supports cd ~ (home), cd .. 
+(parent), cd - (previous $OLDPWD), cd / (root), and -P (physical directory traversal). 
+
+mkdir [OPTIONS] DIRECTORY... (Make Directories): Creates new directories. -p (--parents) creates parent 
+directories as needed; -m 755 (--mode) sets octal permissions at creation; -v (-verbose) logs every created 
+folder. 
+
+rmdir [OPTIONS] DIRECTORY... (Remove Empty Directories): Safely removes empty directories without 
+deleting non-empty folders. -p removes nested empty parent directories recursively; -v prints verbose 
+removal messages; --ignore-fail-on-non-empty suppresses nonempty errors. 

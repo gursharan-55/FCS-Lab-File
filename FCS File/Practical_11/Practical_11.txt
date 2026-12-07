@@ -1,0 +1,15 @@
+# Creating and Configuring a Cloud-Based Virtual Machine and Performing Basic Linux 
+Operations 
+ 
+Aim 
+
+To create and configure a cloud-based virtual machine on Google Cloud Compute Engine and perform basic 
+Linux administrative operations on the virtual machine. 
+
+Theory & VM Configuration 
+
+A cloud-based Virtual Machine (VM) is a software-emulated computer hosted on remote cloud data center 
+infrastructure, accessible over the Internet via SSH. In Google Cloud Console, navigate to Compute Engine → 
+VM Instances → Create Instance and configure: VM Name = cloud-lab-vm, Operating System = Ubuntu Linux, 
+Machine Type = Small/basic configuration, Boot Disk = Ubuntu, and Network = Default. Launch the terminal 
+via the SSH button.

@@ -1,0 +1,24 @@
+# Analyzing Computer System Performance using Linux Monitoring Commands (top, 
+htop, vmstat, iostat, free) 
+
+Aim 
+
+To analyze computer system performance by monitoring CPU utilization, memory usage, disk I/O activity, and 
+running processes using Linux system monitoring commands (top, htop, vmstat, iostat, and free). 
+
+Procedure 
+
+1. top (Real-Time Process & CPU Monitor): Execute top to inspect load averages, CPU states (us, sy, id, wa), 
+memory usage, and per-process PID, %CPU, and %MEM. Press q to exit. 
+
+2. htop (Interactive System Viewer): Install if needed via sudo apt install htop and run htop for color-coded 
+per-core CPU bars, memory meters, and tree-view process management. Press F10 to exit. 
+
+3. vmstat (Virtual Memory & Kernel Activity): Execute vmstat 2 to sample runnable processes, swap activity, 
+block I/O, interrupts, and context switches every 2 seconds (Ctrl+C to stop). 
+
+4. iostat (Disk Input/Output Telemetry): Install sysstat (sudo apt install sysstat) and execute iostat or iostat 2 
+to measure device transfers per second (tps), read rate (kB_read/s), and write rate (kB_wrtn/s). 
+
+5. free -h (Memory & Swap Summary): Execute free -h to inspect total, used, free, buffer/cache, and 
+available physical RAM and swap space.
