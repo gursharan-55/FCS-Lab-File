@@ -1,0 +1,11 @@
+whoami && id
+
+who -H
+
+tty && hostname
+
+uname -srm
+
+uptime -p && date
+
+free -h
