@@ -1,0 +1,8 @@
+#Step 1: Update package index
+sudo apt update
+
+# Install Gcc,G++,and make  via build-essential
+sudo apt intstall buils-essential
+
+#Verify installed GCC version
+gcc --version
