@@ -1,0 +1,9 @@
+pwd -L
+
+mkdir -pvm 755 project_2026/src/utils
+
+cd project_2026/src/utils && pwd
+
+cd -
+
+rmdir -pv project_2026/src/utils
