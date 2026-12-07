@@ -1,0 +1,9 @@
+mkdir -p ~/lab && cd ~/lab
+
+echo "Virtualization Lab - gursharan" > test.txt
+
+cat test.txt
+
+systemd-detect-virt
+
+lscpu | grep -E 'Model name|CPU\(s\):|Hypervisor'
