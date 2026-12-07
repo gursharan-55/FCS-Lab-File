@@ -1,0 +1,15 @@
+mkdir ~/git_demo && cd ~/git_demo && git init
+
+git config --global user.name "gursharan"
+
+git config --global user.email "gursharan@ubuntu.local"
+
+echo "# Git Fundamentals Demo" > README.md
+
+git status -s
+
+git add README.md
+
+git commit -m "Initial commit: Add README.md"
+
+git log --oneline
