@@ -1,0 +1,7 @@
+git remote add origin https://github.com/gursharan/github-sync-demo.git
+
+git remote -v
+
+git push -u origin main
+
+git pull origin main
