@@ -1,0 +1,10 @@
+#Source code in hello.c
+#include <stdio.h>
+int nmain({
+printf("Hello from Ubuntu (User: gursharan)!\n");
+return 0;
+}
+
+# compile and run 
+gcc -Wall hello.c -o hello
+./hello
