@@ -1,0 +1,6 @@
+mkdir -p
+gcc --version
+cat hello.c
+gcc -Wall hello.c -o hello
+./hello
+  
