@@ -1,0 +1,5 @@
+vmstat 1 3
+
+gcc -Wall sbrk_demo.c -o sbrk_demo && ./sbrk_demo
+
+gcc -Wall malloc_thresh.c -o malloc_thresh && ./malloc_thresh
