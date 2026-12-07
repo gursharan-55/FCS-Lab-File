@@ -1,0 +1,7 @@
+pwd && mkdir cloudlab && cd cloudlab
+
+echo "Hello Cloud - IaaS Demo by gursharan" > test.txt
+
+cat test.txt
+
+uname -a
