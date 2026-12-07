@@ -1,0 +1,7 @@
+1. hostnamectl
+Static hostname : ubuntu
+Icon nmae: computer-vm
+Virtualization : Oracle
+
+2. whoami && groups
+gursharan
